@@ -1,12 +1,17 @@
 
 ## Overview
-
+Chest
+for a videogame
+2 weeks
+Modelling, texturing, rigging
 
 
 ## End Users
+This chest will for people who appreciate an almost vintage style, hand crafted, and worn chest. A rugged, relaxed theme, for a game that you would play to wind down after work. This chest is for 30-40 year olds who need to relax a bit.
 
 
 
+[]',.pyfgcrl/=aoeuidhtns-;qjkxbmwvz
 ## Requirements
 
 - Functioning Lid
