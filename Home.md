@@ -12,28 +12,28 @@ This chest will for people who appreciate an almost vintage style, hand crafted,
 
 
 []',.pyfgcrl/=aoeuidhtns-;qjkxbmwvz
+
 ## Requirements
 
 - Functioning Lid
-    - Fits the main design theme (Wooden style textures with metal hinges)
+    - Fits the main design theme 
     - Is rigged to open and close with an armature
     - Has an open and closing animation (About 2 Seconds)
 - Main body
     - Has hinges that connect to the lid and are rigged
-    - Has a key hole or some way of being opened
-    - Has wooden style textures with metal linings
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - Has a key hole or lock (20x20mm)
+    - Fits the main design theme
+- Hand crafted style (theme)
+    - Wooden textures with metal hinges and lock
+    - Worn out look with physical damage and sun wear.
+    - Long and skinny made for storing specific items (like a bow)
 
 
 ## Implications
 
 ### Aesthetics
->Aesthetics is...and is important in my project because…
-
->I will address this by...
+>Aesthetics is how good something looks, it is about whether something is pleasing to look at or not, and is important because the aesthetics of an environment or object tells an important message, and if something is not pleasing to look at the players will not want to look at it, and vice versa, if something is pleasing to look at the player will want to look at it more. Some things can look ugly on accident making it worse for the player, but making things with poor aesthetics on purpose can be used as a tool for designers. Most things though, are made to look pleasing to the end users to attract them to engage further with the object or environment. 
+>I will address this by being very deliberate with how I make my treasure chest look 
 
 ### Functionality
 >Functionality is...and is important in my project because…
