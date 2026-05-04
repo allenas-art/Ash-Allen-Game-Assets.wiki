@@ -39,6 +39,6 @@ This chest will for people who appreciate an almost vintage style, hand crafted,
 
 ### Intellectual Property
 >Intellectual Property is wether or not the project is original or copyrightable and is important in my project because if your project is too similar to another asset from another company you can get sued for money.
->I will address this by making and original asset that is dissimilar enough from other recognisable chest assets to prevent a lawsuit
+>I will address this by making and original asset that is dissimilar enough from other recognisable chest assets to prevent a lawsuit.
 
 
