@@ -1,10 +1,10 @@
 
 ## Overview
-This project is making a treasure chest for a video game I will make in the future. The chest will long and skinny in a hand made and worn style that suited for holding the bow used by the main character of the game. The game is about a hunter that goes into the forest to hunt different kinds of animals with a bow and arrow and some other tools. The game is mostly calming and quiet with maybe a few unnerving or creepy aspects in certain area. To make the chest I will have two-three weeks to model, texture, rig, and animate the chest.
+This project is making a treasure chest for a video game I will make in the future. The chest will long and skinny in a hand made and worn style that suited for holding the bow used by the main character of the game. The game is about a hunter that goes into the forest to hunt different kinds of animals with a bow and arrow and some other tools. The game is mostly calming and quiet with maybe a few unnerving or creepy aspects in certain area. To make the chest I will have two-three weeks to model, texture, and rig.
 
 
 ## End Users
-This chest will for people who appreciate an almost vintage style, hand crafted, and worn chest. A rugged, relaxed theme, for a game that you would usually play to wind down after a day of work. It is for most age ranges but mainly for 25-40 year olds who enjoy hunting as a hobby or are interested in the concept
+This chest will for people who appreciate an almost vintage style, hand crafted, and worn chest. A rugged, relaxed theme, for a game that you would usually play to wind down after a day of work. It is for most age ranges but mainly for 25-40 year olds who enjoy hunting as a hobby or are interested in the concept.
 
 
 ## Requirements
